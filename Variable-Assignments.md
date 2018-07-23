@@ -3,7 +3,18 @@
 price = 200
 discount = 0.1
 afterDiscount = price * discount
+print(afterDiscount)
 ```
-### Result:
-> 20
+#### Output:
+> 20.0
 
+## Example 2:
+```py
+a = 'Universiti'
+b = 'Utara'
+c = 'Malaysia'
+d = a + b + c
+print(d)
+```
+#### Output:
+> UniversitiUtaraMalaysia
