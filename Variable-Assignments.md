@@ -5,7 +5,6 @@ discount = 0.1
 afterDiscount = price * discount
 print(afterDiscount)
 ```
-#### Output:
 > 20.0
 
 ## Example 2:
@@ -16,5 +15,4 @@ c = 'Malaysia'
 d = a + b + c
 print(d)
 ```
-#### Output:
 > UniversitiUtaraMalaysia
