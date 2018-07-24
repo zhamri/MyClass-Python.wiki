@@ -15,6 +15,11 @@
 ```
 > False
 
+```py
+"malaysia" == "malaysia"
+```
+> True
+
 ## Not Equal:
 
 ```py
@@ -26,6 +31,11 @@
 2 != 2
 ```
 > False
+
+```py
+"Malaysia" != "malaysia"
+```
+> True
 
 ## Greater Than:
 
@@ -39,6 +49,11 @@
 ```
 > False
 
+```py
+"Malaysia" > "malaysia"
+```
+> False
+
 ## Less Than:
 
 ```py
@@ -48,6 +63,11 @@
 
 ```py
 2 < 3
+```
+> True
+
+```py
+"Malaysia" < "malaysia"
 ```
 > True
 
