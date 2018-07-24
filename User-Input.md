@@ -53,3 +53,20 @@ while jawapan!= "Ipoh":
 > SALAH!  
 > Apakah ibu negeri Perak? Ipoh  
 > Tahniah!!!  
+
+```py
+max = 3
+for i in range(max):
+    jawapan = input('Apakah ibu negeri Perak? ')
+    if jawapan == "Ipoh":
+        print ('Tahniah!!!')
+        break
+    else:
+        print('SALAH!, cuba lagi', (max-1)-i, 'kali')
+```
+> Apakah ibu negeri Perak? Taiping  
+> SALAH!, cuba lagi 2 kali  
+> Apakah ibu negeri Perak? Kangar  
+> SALAH!, cuba lagi 1 kali  
+> Apakah ibu negeri Perak? Alor Setar  
+> SALAH!, cuba lagi 0 kali  
