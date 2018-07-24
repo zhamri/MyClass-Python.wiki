@@ -1,9 +1,9 @@
 ## Example 1:
 ```py
-price = 200
-discount = 0.1
-afterDiscount = price * discount
-print(afterDiscount)
+harga = 200
+diskaun = 0.1
+selepasDiskaun = harga * diskaun
+print(selepasDiskaun)
 ```
 > 20.0
 
