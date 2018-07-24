@@ -1,0 +1,10 @@
+[Home](https://github.com/zhamri/MyClass-Python/wiki)  
+---  
+[Data Types](https://github.com/zhamri/MyClass-Python/wiki/Data-Types)    
+[Variable Assignments](https://github.com/zhamri/MyClass-Python/wiki/Variable-Assignments)    
+[Comparison Operators](https://github.com/zhamri/MyClass-Python/wiki/Comparison-Operators)    
+[Strings](https://github.com/zhamri/MyClass-Python/wiki/Strings)    
+[if Statement](https://github.com/zhamri/MyClass-Python/wiki/if-Statement)  
+[Lists](https://github.com/zhamri/MyClass-Python/wiki/Lists)    
+[for Statement](https://github.com/zhamri/MyClass-Python/wiki/for-Statement)  
+[User Input](https://github.com/zhamri/MyClass-Python/wiki/User-Input)  
