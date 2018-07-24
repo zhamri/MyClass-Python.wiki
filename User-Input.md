@@ -37,3 +37,19 @@ print(n1 + n2)
 > Masukan nombor kedua: 5.5  
 > 4.5 5.5  
 > 10.0  
+
+```py
+jawapan = "tidak_pasti"
+while jawapan!= "Ipoh":
+    jawapan = input('Apakah ibu negeri Perak? ')
+    if jawapan == "Ipoh":
+        print ('Tahniah!!!')
+    else:
+        print('SALAH!')
+```
+> Apakah ibu negeri Perak? Kuala Kangsar  
+> SALAH!  
+> Apakah ibu negeri Perak? Taiping  
+> SALAH!  
+> Apakah ibu negeri Perak? Ipoh  
+> Tahniah!!!  
