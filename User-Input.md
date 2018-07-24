@@ -1,0 +1,39 @@
+## Example:
+
+```py
+nama = input('Masukan nama anda: ')
+print('Selamat Pagi', nama)
+```
+> Masukan nama anda: Ali  
+> Selamat Pagi Ali
+
+```py
+nama = input('Masukan nama anda: ')
+umur = input('Masukan umur anda: ')
+print('Umur', nama, 'adalah', umur, 'tahun.')
+```
+> Masukan nama anda: Ahmad  
+> Masukan umur anda: 25  
+> Umur Ahmad adalah 25 tahun.  
+
+```py
+n1 = int(input('Masukan nombor pertama: '))
+n2 = int(input('Masukan nombor kedua: '))
+print(n1, n2)
+print(n1 + n2)
+```
+> Masukan nombor pertama: 4  
+> Masukan nombor kedua: 5  
+> 4 5  
+> 9 
+
+```py
+n1 = float(input('Masukan nombor pertama: '))
+n2 = float(input('Masukan nombor kedua: '))
+print(n1, n2)
+print(n1 + n2)
+```
+> Masukan nombor pertama: 4.5  
+> Masukan nombor kedua: 5.5  
+> 4.5 5.5  
+> 10.0  
