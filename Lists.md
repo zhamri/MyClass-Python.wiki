@@ -1,4 +1,4 @@
-#### Example 1:
+## Example 1:
 
 ```py
 list1 = [7, 2, 4, 1, 9]
@@ -34,7 +34,7 @@ print(list4)
 ```
 > ['Kedah', 'Perlis', 'Pulau Pinang', 'Sabah', 'Sarawak']
 
-#### Example 2:
+## Example 2:
 ```py
 list4[7] = "Kelantan"
 print(list4)
@@ -53,7 +53,7 @@ print(list4)
 ```
 > ['Kedah', 'Kelantan', 'Pulau Pinang', 'Sabah', 'Sarawak', 'Terengganu']
 
-#### Example 3:
+## Example 3:
 ```py
 list4.pop()
 print(list4)
