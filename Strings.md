@@ -1,6 +1,6 @@
 ## String Manipulation:
 
-### Example 1: 
+## Example 1: 
 ```py
 myString = 'MALAYSIA'
 ```
@@ -47,7 +47,7 @@ print(myString[::-1])
 > aisyalaM
 
 ---
-### Example 2:
+## Example 2:
 
 ```py
 myString = 'malaysia'
@@ -68,7 +68,7 @@ print(myString.title())
 > Ini Tanah Airku
 
 ---
-### Example 3:
+## Example 3:
 
 ```py
 myString = 'malaysia adalah tanah airku'
