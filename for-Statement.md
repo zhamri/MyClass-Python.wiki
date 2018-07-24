@@ -72,3 +72,21 @@ for x in range(3):
 > hello  
 > hello
 
+```py
+for i in range(3,9):
+    print(i)
+```
+> 3  
+> 4  
+> 5  
+> 6  
+> 7  
+> 8  
+
+```py
+for i in range(3,9,2):
+    print(i)
+```
+> 3  
+> 5   
+> 7  
