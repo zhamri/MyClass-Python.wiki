@@ -1,5 +1,6 @@
 [Home](https://github.com/zhamri/MyClass-Python/wiki)  
 ---  
+[Hello World](https://github.com/zhamri/MyClass-Python/wiki/Hello-World)  
 [Data Types](https://github.com/zhamri/MyClass-Python/wiki/Data-Types)    
 [Variable Assignments](https://github.com/zhamri/MyClass-Python/wiki/Variable-Assignments)    
 [Comparison Operators](https://github.com/zhamri/MyClass-Python/wiki/Comparison-Operators)    
